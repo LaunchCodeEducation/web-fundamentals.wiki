@@ -1,1 +1,0 @@
-# Linux problems and solutions go here
