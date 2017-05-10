@@ -1,1 +1,1 @@
-## By the end of this class the student will be able to: 
+## By the end of this class students will be able to: 
