@@ -1,1 +1,0 @@
-# Mac errors and solutions go here
