@@ -1,5 +1,6 @@
 ## By the end of this class students will be able to: 
 
+### HTML
 - Identify the main type of content on the WWW
 - Know what HTML stands for
 - Describe the request/response flow defined by HTTP
@@ -11,6 +12,7 @@
 - Describe inline and block display; for common elements identify their default display
 - Describe HTML document structure and associated elements: doctype, `<html>`, `<head>`, `<body>`, `<title>`
 
+### Git
 - Describe the main functionality provided by a version control system (VCS)
 - Describe the practical applications of this functionality: revision history, collaboration, backup
 - Explain what a repository is
