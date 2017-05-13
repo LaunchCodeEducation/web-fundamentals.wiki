@@ -6,11 +6,12 @@
 - Describe the request/response flow defined by HTTP
 - Describe the components of HTML tag structure
 - Describe what an HTML element is, and how an element is related to a tag
-- Name and describe the purpose of common HTML tags: `<b>`, `<em>`, `<a>`, `<img>`, `<br>`, `<p>`, `<span>`, `<div>`, `<form>`
+- Name, describe the purpose of, and use common HTML tags: `<b>`, `<em>`, `<a>`, `<img>`, `<br>`, `<p>`, `<span>`, `<div>`, `<form>`
 - Define HTML attributes and how they are used
 - Describe how whitespace in HTML documents affects rendering
 - Describe inline and block display; for common elements identify their default display
 - Describe HTML document structure and associated elements: doctype, `<html>`, `<head>`, `<body>`, `<title>`
+- Create a properly-structured document head
 
 ### Git
 - Describe the main functionality provided by a version control system (VCS)
