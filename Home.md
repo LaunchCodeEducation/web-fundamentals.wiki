@@ -6,8 +6,8 @@ Class # | Topics | Learning Objectives
 4 | HTML forms and inputs | &nbsp;
 5 | Validating forms, redirecting, HTML escaping | &nbsp;
 6 | Templates | &nbsp;
-7 | Databases and SQL | &nbsp;
-8 | More on Databases and SQL | &nbsp;
+7 | Databases and SQL | [Class 7 Objectives](Class-7-Learning-Objectives)
+8 | More on Databases and SQL | [Class 8 Objectives](Class-8-Learning-Objectives)
 9 | Object-Relational Mapping | &nbsp;
 10 | User Authentication | &nbsp;
 11 | TBD | &nbsp;
